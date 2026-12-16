@@ -32,7 +32,7 @@ btnSearch.onclick = () =>{
     const inputSearch = txtSearch.value;
 
     const filterStudentsContent = students
-                            .filter((student) => student.name.toLocaleLowerCase().startsWith(inputSearch.toLocaleLowerCase()))
+                            .filter((student) => student.name.toLocaleLowerCase().includes(inputSearch.toLocaleLowerCase()))
                             .map((student) => {
                                                 return `<div class="studentCard">
                                                             <p>Student Name: <span >${student.name}</span></p>
